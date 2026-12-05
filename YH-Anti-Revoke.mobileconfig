@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerURL</key>
+				<string>https://cloudflare-dns.com/dns-query</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>1.1.1.1</string>
+					<string>1.0.0.1</string>
+				</array>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Encrypted DNS-over-HTTPS using Cloudflare Public DNS. Does not prevent app certificate revocation.</string>
+			<key>PayloadDisplayName</key>
+			<string>YH-Anti-Revoke DNS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.yh.antirevoke.dns.244054a3-1973-4639-9c92-90970a7fdd20</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>244054A3-1973-4639-9C92-90970A7FDD20</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Encrypted DNS profile for YH-Anti-Revoke. DNS privacy only; no certificate-revocation bypass.</string>
+	<key>PayloadDisplayName</key>
+	<string>YH-Anti-Revoke</string>
+	<key>PayloadIdentifier</key>
+	<string>com.yh.antirevoke.profile.a95d6f44-a6b7-4a71-908a-cc33cdf477dc</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>A95D6F44-A6B7-4A71-908A-CC33CDF477DC</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
